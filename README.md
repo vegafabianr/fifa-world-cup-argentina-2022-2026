@@ -11,3 +11,5 @@ pip install pandas matplotlib pillow openpyxl
 - Place mundial.xlsx on your Desktop, with the sheets 2022 and 2026. - Place the players’ photos in Desktop/players/, using the filename format first_name_last_name.jpg (lowercase, spaces replaced with underscores). - Run bar_mundial_v2.py.
 
 The output is saved as Desktop/performance.jpg.
+
+![Horizontal bar chart depicting the SofaScore ratings of Argentina players](https://github.com/vegafabianr/fifa-world-cup-argentina-2022-2026/blob/main/performance.jpg)
