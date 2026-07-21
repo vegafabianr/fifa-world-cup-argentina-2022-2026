@@ -1,0 +1,11 @@
+# Fotos de jugadores (derechos de autor de terceros)
+players/
+
+# Datos en excel (opcional: descomentar si no queres subirlo)
+# mundial.xlsx
+
+# Imagen final exportada (se regenera con el script)
+performance.jpg
+
+# Archivos propios de Mac
+.DS_Store
