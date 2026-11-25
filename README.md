@@ -1,15 +1,11 @@
-Argentina national team performance: 2022 vs. 2026 World Cup
+# Argentina national team performance: 2022 vs. 2026 World Cup
 
-Python script that generates a horizontal bar chart comparing the SofaScore ratings of Argentina players who played in both World Cups.
+A horizontal bar chart comparing the SofaScore ratings of the Argentina players who played in both World Cups.
 
-### Requirements
+![Horizontal bar chart of the SofaScore ratings of Argentina players, 2022 and 2026](performance.jpg)
 
-pip install pandas matplotlib pillow openpyxl
+## How to run it
 
-### Usage
-
-- Place mundial.xlsx on your Desktop, with the sheets 2022 and 2026. - Place the players’ photos in Desktop/players/, using the filename format first_name_last_name.jpg (lowercase, spaces replaced with underscores). - Run bar_mundial_v2.py.
-
-The output is saved as Desktop/performance.jpg.
-
-![Horizontal bar chart depicting the SofaScore ratings of Argentina players](https://github.com/vegafabianr/fifa-world-cup-argentina-2022-2026/blob/main/performance.jpg)
+1. Install the libraries: `pip install pandas matplotlib pillow openpyxl`.
+2. Put `mundial.xlsx` (sheets `2022` and `2026`) in your `Desktop` folder, and the players' photos in `Desktop/players/`, named `first_name_last_name.jpg` (lowercase, spaces replaced with underscores).
+3. Run the notebook `Argentina_World_Cups.ipynb`. The chart is saved as `Desktop/performance.jpg`.
